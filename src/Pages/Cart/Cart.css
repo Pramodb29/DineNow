@@ -1,0 +1,144 @@
+.cart {
+    margin-top: 50px;
+   
+}
+
+.cart-heading {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.cart-items-title {
+    display: grid;
+    grid-template-columns: 0.5fr 1fr 2fr 1fr 1fr 1fr;
+    align-items: center;
+    font-weight: bold;
+    color: #333;
+    background-color: #f7f7f7;
+    padding: 10px;
+}
+
+.cart-items-item {
+    display: grid;
+    grid-template-columns: 0.5fr 1fr 2fr 1fr 1fr 1fr;
+    align-items: center;
+    padding: 10px 0;
+    color: black;
+}
+
+.cart-items-item img {
+    width: 70px;
+    height: auto;
+    object-fit: cover;
+}
+
+.cart hr {
+    height: 1px;
+    background-color: #e2e2e2;
+    border: none;
+}
+
+.delete-icon {
+    cursor: pointer;
+    font-size: 25px;
+    margin-left: 20px;
+    color: #888;
+    transition: color 0.2s;
+}
+.delete-icon:hover {
+    color: tomato;
+}
+
+.cart-bottom {
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.cart-coupon {
+    flex: 1;
+    border: 1px solid #e2e2e2;
+    padding: 15px;
+    border-radius: 4px;
+}
+
+.cart-coupon h3 {
+    background-color: #ff6b35;
+    color: white;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+
+.cart-promocode-input {
+    margin-top: 10px;
+    display: flex;
+    background-color: #f7f7f7;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.cart-promocode-input input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 10px;
+    background: transparent;
+}
+
+.cart-promocode-input button {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+.cart-total {
+    flex: 1;
+    border: 1px solid #e2e2e2;
+    padding: 15px;
+    border-radius: 4px;
+}
+
+.cart-total h3 {
+    background-color: #ff6b35;
+    color: white;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+
+.cart-total-details {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    color: #555;
+}
+
+.cart-total-details.total {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.cart-total button {
+    border: none;
+    color: white;
+    background-color: black;
+    width: 100%;
+    padding: 12px 0;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+@media (max-width: 750px) {
+    .cart-items-title, .cart-items-item {
+        grid-template-columns: 1fr 2fr 1fr;
+        font-size: 14px;
+    }
+    .cart-bottom {
+        flex-direction: column;
+    }
+}

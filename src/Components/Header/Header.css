@@ -1,0 +1,81 @@
+.header {
+    height: 34vw;
+    margin: 30px auto;
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    margin-top: -5px;
+}
+
+.carousel-img {
+    height: 34vw;
+    object-fit: cover;
+}
+
+.header-content {
+    position: absolute;
+    display: flex;
+    flex-direction: column; /* Keep items stacked */
+    justify-content: flex-start;
+    align-items: flex-start;
+    max-width: 50%;
+    gap: 1.5vw;
+    bottom: 10%;
+    left: 6vw;
+    animation: fadeIn 3s;
+    z-index: 2;
+}
+
+h2, h4 {
+    animation: fadeIn 3s;
+    color: black;
+    margin: 0; /* Prevent extra space pushing items */
+}
+
+.header-content h2 {
+    font-weight: 500;
+    font-size: max(2.5vw, 22px);
+}
+
+.header-content p {
+    color: black;
+    font-size: 1vw;
+    margin: 0;
+}
+
+button {
+    border: none;
+    font-weight: 500;
+    padding: 1vw 2.3vw;
+    background-color: rgb(36, 11, 11);
+    font-size: 18px;
+    border-radius: 50px;
+    color: white;
+    animation: fadeIn 3s;
+}
+
+@media (max-width:1050px) {
+    .header-content {
+        max-width: 45%;
+    }
+    h2, h4 {
+        font-size: 15px;
+    }
+}
+
+@media (max-width:750px) {
+    .header-content {
+        max-width: 65%;
+        bottom: 5%; /* Move up slightly for mobile */
+    }
+    .header-content p {
+        display: none;
+    }
+    h2, h4 {
+        font-size: 12px;
+    }
+    .header-content button {
+        padding: 2vw 4vw;
+        font-size: 14px;
+    }
+}
